@@ -1,0 +1,17 @@
+[project]
+name = "zeroghostjobs-mcp"
+version = "1.0.0"
+description = "MCP server for searching fresh direct-ATS tech & AI jobs and detecting ghost jobs — powered by ZeroGhostJobs.com"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+zeroghostjobs-mcp = "server:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
